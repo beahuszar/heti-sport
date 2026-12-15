@@ -85,6 +85,12 @@ function gymnasticsDetails(title, subtitle) {
   };
 }
 
+function portUrl(path) {
+  if (!path) return null;
+  const url = new URL(path, 'https://port.hu');
+  return url.origin === 'https://port.hu' ? url.href : null;
+}
+
 const ymd = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(d);
 const weekday = (d) => new Intl.DateTimeFormat('en-US', { timeZone: TZ, weekday: 'short' }).format(d);
 const addDays = (s, n) => {
@@ -140,7 +146,7 @@ async function main() {
             live: Boolean(p.is_live_mp),
             ...(['kezilabda', 'vizilabda'].includes(sport.id) && !HU_TEAMS.test(text) && { teamsUnknown: true }),
             ...(sport.id === 'torna' && gymnasticsDetails(p.title, p.episode_title)),
-            url: p.film_url ? `https://port.hu${p.film_url}` : null,
+            url: portUrl(p.film_url),
           });
         }
       }
