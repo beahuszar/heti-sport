@@ -35,6 +35,7 @@ const SPORTS = [
   { id: 'vizilabda', test: (t) => /vízilabda/i.test(t) && HU_TEAMS.test(t) },
   { id: 'kezilabda', test: (t) => /kézilabda/i.test(t) && HU_TEAMS.test(t) },
   { id: 'mukorcsolya', test: (t) => /műkorcsolya|jégtánc/i.test(t) },
+  { id: 'szertorna', test: (t) => /szertorna|tornász|^Torna\b|torna[- ]?(vb|Eb|világ|Európa)/i.test(t) },
   {
     id: 'tenisz',
     test: (t) =>
