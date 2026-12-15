@@ -35,7 +35,12 @@ const SPORTS = [
   { id: 'vizilabda', test: (t) => /vízilabda/i.test(t) && HU_TEAMS.test(t) },
   { id: 'kezilabda', test: (t) => /kézilabda/i.test(t) && HU_TEAMS.test(t) },
   { id: 'mukorcsolya', test: (t) => /műkorcsolya|jégtánc/i.test(t) },
-  { id: 'szertorna', test: (t) => /szertorna|tornász|^Torna\b|torna[- ]?(vb|Eb|világ|Európa)/i.test(t) },
+  {
+    id: 'torna',
+    test: (t) =>
+      /szertorna|tornász|^Torna\b|torna[- ]?(vb|Eb|világ|Európa)/i.test(t) &&
+      /világkupa|világbajnok|vb\b|Európa-bajnok|Eb\b|olimpi|Grand Prix|Challenge|bajnokság|döntő|selejtező|kupa/i.test(t),
+  },
   {
     id: 'tenisz',
     test: (t) =>
@@ -50,6 +55,28 @@ const SPORTS = [
       !OTHER_BALL.test(t) && /labdarúg|foci|UEFA|FIFA/i.test(t) && FOOTBALL_INTL.test(t),
   },
 ];
+
+const APPARATUS = [
+  ['Talaj', /talaj/i],
+  ['Lólengés', /lóleng/i],
+  ['Gyűrű', /gyűrű/i],
+  ['Ugrás', /ugrás/i],
+  ['Felemás korlát', /felemás/i],
+  ['Korlát', /(?<!felemás )korlát/i],
+  ['Nyújtó', /nyújtó/i],
+  ['Gerenda', /gerenda/i],
+  ['Egyéni összetett', /összetett/i],
+  ['Csapat', /csapat/i],
+];
+
+function gymnasticsDetails(title, subtitle) {
+  const text = `${title} ${subtitle ?? ''}`;
+  const gender = [/női|nők/i.test(text) && 'Női', /férfi/i.test(text) && 'Férfi'].filter(Boolean);
+  return {
+    competition: title.replace(/^(Szer)?torna:\s*/i, ''),
+    tags: [...gender, ...APPARATUS.filter(([, re]) => re.test(text)).map(([name]) => name)],
+  };
+}
 
 const ymd = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(d);
 const weekday = (d) => new Intl.DateTimeFormat('en-US', { timeZone: TZ, weekday: 'short' }).format(d);
@@ -105,6 +132,7 @@ async function main() {
             title: p.title,
             subtitle: p.episode_title || null,
             live: Boolean(p.is_live_mp),
+            ...(sport.id === 'torna' && gymnasticsDetails(p.title, p.episode_title)),
             url: p.film_url ? `https://port.hu${p.film_url}` : null,
           });
         }

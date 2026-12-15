@@ -6,7 +6,7 @@ const SPORTS = [
   { id: 'atletika', name: 'Atlétika', icon: '🏃' },
   { id: 'kerekpar', name: 'Kerékpár', icon: '🚴' },
   { id: 'mukorcsolya', name: 'Műkorcsolya', icon: '⛸️' },
-  { id: 'szertorna', name: 'Szertorna', icon: '🤸' },
+  { id: 'torna', name: 'Torna', icon: '🤸' },
 ];
 
 const TZ = 'Europe/Budapest';
@@ -23,8 +23,9 @@ const el = (tag, attrs = {}, ...children) => {
 
 function row(e) {
   const start = new Date(e.start);
-  const showSub = e.subtitle && !e.title.includes(e.subtitle);
-  const title = e.url ? el('a', { href: e.url, target: '_blank', rel: 'noopener' }, e.title) : e.title;
+  const label = e.competition ?? e.title;
+  const showSub = e.subtitle && !label.includes(e.subtitle);
+  const title = e.url ? el('a', { href: e.url, target: '_blank', rel: 'noopener' }, label) : label;
   return el(
     'li',
     { class: start < new Date() ? 'past' : '' },
@@ -37,6 +38,7 @@ function row(e) {
       e.live ? el('span', { class: 'live' }, 'ÉLŐ') : null,
       title,
       showSub ? el('small', {}, e.subtitle) : null,
+      e.tags?.length ? el('span', { class: 'tags' }, ...e.tags.map((t) => el('span', { class: 'tag' }, t))) : null,
     ),
   );
 }
