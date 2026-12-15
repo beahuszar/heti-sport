@@ -42,6 +42,7 @@ const SPORTS = [
   { id: 'vizilabda', test: (t) => /vízilabda/i.test(t) && huOrUnknown(t) },
   { id: 'kezilabda', test: (t) => /kézilabda/i.test(t) && huOrUnknown(t) },
   { id: 'mukorcsolya', test: (t) => /műkorcsolya|jégtánc/i.test(t) },
+  { id: 'uszas', test: (t) => /úszás|úszó|rövidpályás/i.test(t) && !/szinkronúsz|műúsz/i.test(t) },
   {
     id: 'torna',
     test: (t) =>
@@ -130,6 +131,7 @@ async function main() {
           if (p.is_repeat || p.is_child_event) continue;
           const category = p.restriction?.category ?? '';
           if (!SPORT_CHANNELS.has(ch.id) && !category.startsWith('sport')) continue;
+          if (category.includes('dokumentum')) continue;
 
           const text = [p.title, p.episode_title].filter(Boolean).join(' | ');
           if (SKIP.test(text) || /magazin/i.test(p.short_description ?? '')) continue;

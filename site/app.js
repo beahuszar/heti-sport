@@ -6,6 +6,7 @@ const SPORTS = [
   { id: 'atletika', name: 'Atlétika', icon: '🏃' },
   { id: 'kerekpar', name: 'Kerékpár', icon: '🚴' },
   { id: 'mukorcsolya', name: 'Műkorcsolya', icon: '⛸️' },
+  { id: 'uszas', name: 'Úszás', icon: '🏊' },
   { id: 'torna', name: 'Torna', icon: '🤸' },
 ];
 
