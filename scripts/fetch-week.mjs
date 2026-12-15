@@ -31,9 +31,16 @@ const OTHER_BALL = /kosárlabda|röplabda|jégkorong|futsal|strandfoci|e-?sport|
 const SKIP =
   /magazin|híradó|összefoglaló|Ez történt|Felvezető|Értékelő|Fradi Tv|Arany pillanatok|Mai helyzet|Sportverda|Szabadidő|esport|All Access|Tisztelt Ász/i;
 
+const TOURNAMENT =
+  /Európa-bajnokság|világbajnokság|olimpi|világkupa|Bajnokok Ligája|Európa[- ]Liga|EHF|selejtező|Final Four|Magyar Kupa/i;
+
+// Knockout games are listed before the pairing is known ("1. elődöntő"); keep them until a later run sees the teams.
+const teamsUnknown = (t) => TOURNAMENT.test(t) && !/\S - \S/.test(t);
+const huOrUnknown = (t) => HU_TEAMS.test(t) || teamsUnknown(t);
+
 const SPORTS = [
-  { id: 'vizilabda', test: (t) => /vízilabda/i.test(t) && HU_TEAMS.test(t) },
-  { id: 'kezilabda', test: (t) => /kézilabda/i.test(t) && HU_TEAMS.test(t) },
+  { id: 'vizilabda', test: (t) => /vízilabda/i.test(t) && huOrUnknown(t) },
+  { id: 'kezilabda', test: (t) => /kézilabda/i.test(t) && huOrUnknown(t) },
   { id: 'mukorcsolya', test: (t) => /műkorcsolya|jégtánc/i.test(t) },
   {
     id: 'torna',
@@ -86,13 +93,12 @@ const addDays = (s, n) => {
   return d.toISOString().slice(0, 10);
 };
 
-// Sunday run → next Mon–Sun; any other day → today until this Sunday.
+// Today until this Sunday; on Sunday also the whole next week.
 function weekRange(now = new Date()) {
   const today = ymd(now);
   const order = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
   const idx = order.indexOf(weekday(now));
-  if (idx === 6) return { from: addDays(today, 1), to: addDays(today, 7) };
-  return { from: today, to: addDays(today, 6 - idx) };
+  return { from: today, to: addDays(today, idx === 6 ? 7 : 6 - idx) };
 }
 
 async function fetchDay(day) {
@@ -132,6 +138,7 @@ async function main() {
             title: p.title,
             subtitle: p.episode_title || null,
             live: Boolean(p.is_live_mp),
+            ...(['kezilabda', 'vizilabda'].includes(sport.id) && !HU_TEAMS.test(text) && { teamsUnknown: true }),
             ...(sport.id === 'torna' && gymnasticsDetails(p.title, p.episode_title)),
             url: p.film_url ? `https://port.hu${p.film_url}` : null,
           });

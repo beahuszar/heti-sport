@@ -39,6 +39,7 @@ function row(e) {
       title,
       showSub ? el('small', {}, e.subtitle) : null,
       e.tags?.length ? el('span', { class: 'tags' }, ...e.tags.map((t) => el('span', { class: 'tag' }, t))) : null,
+      e.teamsUnknown ? el('span', { class: 'tags' }, el('span', { class: 'tag' }, 'csapatok még nem ismertek')) : null,
     ),
   );
 }

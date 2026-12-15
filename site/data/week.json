@@ -1,7 +1,7 @@
 {
   "from": "2026-12-15",
   "to": "2026-12-20",
-  "updatedAt": "2026-12-15T20:04:25.309Z",
+  "updatedAt": "2026-12-15T20:16:59.152Z",
   "events": [
     {
       "sport": "vizilabda",
@@ -94,6 +94,39 @@
       "url": "https://port.hu/adatlap/sorozat/tv/labdarugas-uefa-konferencia-liga-uefa-conference-league/konferencialiga-csoportkor-6-fordulo/event-tv-2335113361-44/episode-4405404"
     },
     {
+      "sport": "kezilabda",
+      "start": "2026-12-18T14:45:00+01:00",
+      "end": "2026-12-18T16:45:00+01:00",
+      "channel": "M4 Sport",
+      "title": "Női kézilabda Európa-bajnokság",
+      "subtitle": "Mérkőzés az 5. helyért",
+      "live": true,
+      "teamsUnknown": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/noi-kezilabda-europa-bajnoksag-european-womens-handball-championship/merkozes-az-5-helyert/event-tv-2322956434-290/episode-4404331"
+    },
+    {
+      "sport": "kezilabda",
+      "start": "2026-12-18T17:30:00+01:00",
+      "end": "2026-12-18T19:05:00+01:00",
+      "channel": "M4 Sport",
+      "title": "Női kézilabda Európa-bajnokság",
+      "subtitle": "1. elődöntő mérkőzés",
+      "live": true,
+      "teamsUnknown": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/noi-kezilabda-europa-bajnoksag-european-womens-handball-championship/1-elodonto-merkozes/event-tv-2322956435-290/episode-3516073"
+    },
+    {
+      "sport": "kezilabda",
+      "start": "2026-12-18T20:00:00+01:00",
+      "end": "2026-12-18T21:35:00+01:00",
+      "channel": "M4 Sport",
+      "title": "Női kézilabda Európa-bajnokság",
+      "subtitle": "2. elődöntő mérkőzés",
+      "live": true,
+      "teamsUnknown": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/noi-kezilabda-europa-bajnoksag-european-womens-handball-championship/2-elodonto-merkozes/event-tv-2322956424-290/episode-3516075"
+    },
+    {
       "sport": "kerekpar",
       "start": "2026-12-19T14:55:00+01:00",
       "end": "2026-12-19T16:20:00+01:00",
@@ -122,6 +155,28 @@
       "subtitle": "Balatonfüredi KSE - PLER-Budapest, 13. forduló",
       "live": true,
       "url": null
+    },
+    {
+      "sport": "kezilabda",
+      "start": "2026-12-20T15:15:00+01:00",
+      "end": "2026-12-20T16:45:00+01:00",
+      "channel": "M4 Sport",
+      "title": "Női kézilabda Európa-bajnokság",
+      "subtitle": "Bronzmérkőzés",
+      "live": true,
+      "teamsUnknown": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/noi-kezilabda-europa-bajnoksag-european-womens-handball-championship/bronzmerkozes/event-tv-2325687320-290/episode-2661932"
+    },
+    {
+      "sport": "kezilabda",
+      "start": "2026-12-20T18:00:00+01:00",
+      "end": "2026-12-20T19:30:00+01:00",
+      "channel": "M4 Sport",
+      "title": "Női kézilabda Európa-bajnokság",
+      "subtitle": "Döntő",
+      "live": true,
+      "teamsUnknown": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/noi-kezilabda-europa-bajnoksag-european-womens-handball-championship/donto/event-tv-2325687303-290/episode-1650229"
     },
     {
       "sport": "kerekpar",
