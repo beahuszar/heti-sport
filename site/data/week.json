@@ -1,0 +1,137 @@
+{
+  "from": "2026-12-15",
+  "to": "2026-12-20",
+  "updatedAt": "2026-12-15T19:54:38.924Z",
+  "events": [
+    {
+      "sport": "vizilabda",
+      "start": "2026-12-15T02:15:00+01:00",
+      "end": "2026-12-15T03:20:00+01:00",
+      "channel": "M4 Sport",
+      "title": "Vízilabda: Világkupa-selejtező, női",
+      "subtitle": "Magyarország - Egyesült Államok mérkőzés",
+      "live": false,
+      "url": "https://port.hu/adatlap/sorozat/tv/vizilabda-vilagkupa-selejtezo-noi-womens-water-polo-world-cup-qualifiers/magyarorszag-egyesult-allamok-merkozes/event-tv-2342291201-290/episode-3576307"
+    },
+    {
+      "sport": "vizilabda",
+      "start": "2026-12-15T15:30:00+01:00",
+      "end": "2026-12-15T16:45:00+01:00",
+      "channel": "M4 Sport",
+      "title": "Női vízilabda világkupa-selejtező",
+      "subtitle": "Hollandia - Magyarország mérkőzés",
+      "live": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/noi-vizilabda-vilagkupa-selejtezo-womens-water-polo-world-cup-qualifiers/hollandia-magyarorszag-merkozes/event-tv-2342607974-290/episode-4408500"
+    },
+    {
+      "sport": "kezilabda",
+      "start": "2026-12-15T20:00:00+01:00",
+      "end": "2026-12-15T21:30:00+01:00",
+      "channel": "M4 Sport",
+      "title": "Női kézilabda Európa-bajnokság",
+      "subtitle": "Magyarország - Norvégia középdöntő mérkőzés",
+      "live": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/noi-kezilabda-europa-bajnoksag-european-womens-handball-championship/magyarorszag-norvegia-kozepdonto-merkozes/event-tv-2321832982-290/episode-4407746"
+    },
+    {
+      "sport": "vizilabda",
+      "start": "2026-12-16T15:20:00+01:00",
+      "end": "2026-12-16T16:40:00+01:00",
+      "channel": "M4 Sport",
+      "title": "Női vízilabda világkupa-selejtező",
+      "subtitle": "Ausztrália - Magyarország mérkőzés",
+      "live": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/noi-vizilabda-vilagkupa-selejtezo-womens-water-polo-world-cup-qualifiers/ausztralia-magyarorszag-merkozes/event-tv-2342617387-290/episode-4408504"
+    },
+    {
+      "sport": "vizilabda",
+      "start": "2026-12-16T20:15:00+01:00",
+      "end": "2026-12-16T21:45:00+01:00",
+      "channel": "M4 Sport",
+      "title": "Vízilabda Bajnokok Ligája",
+      "subtitle": "FTC Telekom - CN Marseille mérkőzés",
+      "live": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/vizilabda-bajnokok-ligaja-len-champions-league/ftc-telekom-cn-marseille-merkozes/event-tv-2321853750-290/episode-4403702"
+    },
+    {
+      "sport": "kerekpar",
+      "start": "2026-12-17T16:55:00+01:00",
+      "end": "2026-12-17T18:00:00+01:00",
+      "channel": "Eurosport 2",
+      "title": "Ciklokrossz: HG Cross",
+      "subtitle": "Nők",
+      "live": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/ciklokrossz-hg-cross-cyclo-cross-hg-cross/nok/event-tv-2318980736-37/episode-4404224"
+    },
+    {
+      "sport": "kerekpar",
+      "start": "2026-12-17T18:35:00+01:00",
+      "end": "2026-12-17T19:45:00+01:00",
+      "channel": "Eurosport 2",
+      "title": "Ciklokrossz: HG Cross",
+      "subtitle": "Férfiak",
+      "live": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/ciklokrossz-hg-cross-cyclo-cross-hg-cross/ferfiak/event-tv-2318980742-37/episode-4404225"
+    },
+    {
+      "sport": "foci",
+      "start": "2026-12-17T21:00:00+01:00",
+      "end": "2026-12-17T23:00:00+01:00",
+      "channel": "M4 Sport",
+      "title": "UEFA Labdarúgó Konferencia-liga: Panathinaikos - Brighton & Hove Albion mérkőzés",
+      "subtitle": "Panathinaikos - Brighton & Hove Albion mérkőzés",
+      "live": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/uefa-labdarugo-konferencia-liga-panathinaikos-brighton-hove-albion-merkozes-uefa-conference-league/panathinaikos-brighton-hove-albion-merkozes/event-tv-2321853873-290/episode-4408850"
+    },
+    {
+      "sport": "foci",
+      "start": "2026-12-17T23:15:00+01:00",
+      "end": "2026-12-18T01:15:00+01:00",
+      "channel": "Sport2",
+      "title": "Labdarúgás: UEFA Konferencia Liga",
+      "subtitle": "Konferencialiga, csoportkör, 6. forduló",
+      "live": false,
+      "url": "https://port.hu/adatlap/sorozat/tv/labdarugas-uefa-konferencia-liga-uefa-conference-league/konferencialiga-csoportkor-6-fordulo/event-tv-2335113361-44/episode-4405404"
+    },
+    {
+      "sport": "kerekpar",
+      "start": "2026-12-19T14:55:00+01:00",
+      "end": "2026-12-19T16:20:00+01:00",
+      "channel": "M4 Sport+",
+      "title": "Terepkerékpár világkupa-sorozat",
+      "subtitle": "Férfi verseny - Belgium",
+      "live": true,
+      "url": "https://port.hu/adatlap/sorozat/tv/terepkerekpar-vilagkupa-sorozat-cyclo-cross-uci-world-cup-koksijde/ferfi-verseny-belgium/event-tv-2325869996-320/episode-4405382"
+    },
+    {
+      "sport": "kezilabda",
+      "start": "2026-12-19T15:30:00+01:00",
+      "end": "2026-12-19T17:45:00+01:00",
+      "channel": "Sport1",
+      "title": "Kézilabda: K&H Liga, férfiak",
+      "subtitle": "Csurgói KK - One Veszprém HC, 13. forduló",
+      "live": true,
+      "url": null
+    },
+    {
+      "sport": "kezilabda",
+      "start": "2026-12-19T17:45:00+01:00",
+      "end": "2026-12-19T20:00:00+01:00",
+      "channel": "Sport1",
+      "title": "Kézilabda: K&H Liga, férfiak",
+      "subtitle": "Balatonfüredi KSE - PLER-Budapest, 13. forduló",
+      "live": true,
+      "url": null
+    },
+    {
+      "sport": "kerekpar",
+      "start": "2026-12-20T19:20:00+01:00",
+      "end": "2026-12-20T20:30:00+01:00",
+      "channel": "M4 Sport+",
+      "title": "Terepkerékpár világkupa-sorozat",
+      "subtitle": "Férfi verseny",
+      "live": false,
+      "url": "https://port.hu/adatlap/sorozat/tv/terepkerekpar-vilagkupa-sorozat-cyclo-cross-uci-world-cup-koksijde/ferfi-verseny/event-tv-2325937829-320/episode-4405181"
+    }
+  ]
+}
