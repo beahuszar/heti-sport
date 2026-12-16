@@ -1,38 +1,8 @@
 {
-  "from": "2026-12-15",
+  "from": "2026-12-16",
   "to": "2026-12-20",
-  "updatedAt": "2026-12-15T21:02:03.170Z",
+  "updatedAt": "2026-12-16T14:47:30.538Z",
   "events": [
-    {
-      "sport": "vizilabda",
-      "start": "2026-12-15T02:15:00+01:00",
-      "end": "2026-12-15T03:20:00+01:00",
-      "channel": "M4 Sport",
-      "title": "Vízilabda: Világkupa-selejtező, női",
-      "subtitle": "Magyarország - Egyesült Államok mérkőzés",
-      "live": false,
-      "url": "https://port.hu/adatlap/sorozat/tv/vizilabda-vilagkupa-selejtezo-noi-womens-water-polo-world-cup-qualifiers/magyarorszag-egyesult-allamok-merkozes/event-tv-2342291201-290/episode-3576307"
-    },
-    {
-      "sport": "vizilabda",
-      "start": "2026-12-15T15:30:00+01:00",
-      "end": "2026-12-15T16:45:00+01:00",
-      "channel": "M4 Sport",
-      "title": "Női vízilabda világkupa-selejtező",
-      "subtitle": "Hollandia - Magyarország mérkőzés",
-      "live": true,
-      "url": "https://port.hu/adatlap/sorozat/tv/noi-vizilabda-vilagkupa-selejtezo-womens-water-polo-world-cup-qualifiers/hollandia-magyarorszag-merkozes/event-tv-2342607974-290/episode-4408500"
-    },
-    {
-      "sport": "kezilabda",
-      "start": "2026-12-15T20:00:00+01:00",
-      "end": "2026-12-15T21:30:00+01:00",
-      "channel": "M4 Sport",
-      "title": "Női kézilabda Európa-bajnokság",
-      "subtitle": "Magyarország - Norvégia középdöntő mérkőzés",
-      "live": true,
-      "url": "https://port.hu/adatlap/sorozat/tv/noi-kezilabda-europa-bajnoksag-european-womens-handball-championship/magyarorszag-norvegia-kozepdonto-merkozes/event-tv-2321832982-290/episode-4407746"
-    },
     {
       "sport": "vizilabda",
       "start": "2026-12-16T15:20:00+01:00",
@@ -117,8 +87,8 @@
     },
     {
       "sport": "kezilabda",
-      "start": "2026-12-18T20:00:00+01:00",
-      "end": "2026-12-18T21:35:00+01:00",
+      "start": "2026-12-18T20:30:00+01:00",
+      "end": "2026-12-18T22:05:00+01:00",
       "channel": "M4 Sport",
       "title": "Női kézilabda Európa-bajnokság",
       "subtitle": "2. elődöntő mérkőzés",
